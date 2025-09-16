@@ -34,7 +34,7 @@ To run this project locally:
 git clone https://github.com/Rahilbhoot/Portofolio.git
 
 # Navigate into the project folder
-cd Portfolio
+cd Portfolio-main
 
 # Install dependencies
 npm install
