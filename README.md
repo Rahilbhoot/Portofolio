@@ -1,12 +1,49 @@
-# React + Vite
+# 🚀 My Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal **portfolio website** built with **React, HTML, and CSS**.  
+It showcases my projects, skills, and contact information in a simple and modern way.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Preview
+![Portfolio Screenshot](./src/assets/portfolio-final_screenshot.png) 
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- **React.js** – Component-based frontend framework
+- **HTML5** – Structure of the website
+- **CSS3** – Styling and layouts
+- **JavaScript (ES6+)** – Functionality and interactivity
+- **Vite** – Fast build tool for development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Features
+- 📌 **Responsive Design** – Works on all devices  
+- 📂 **Projects Section** – Displays my work and GitHub links  
+- 📞 **Contact Form** – Integrated with [Web3Forms](https://web3forms.com/) for submissions  
+- 🎨 **Modern UI** – Clean and minimal design  
+
+---
+
+## ⚙️ Installation & Setup
+To run this project locally:
+
+```bash
+# Clone the repository
+git clone https://github.com/Rahilbhoot/Portofolio.git
+
+# Navigate into the project folder
+cd Portfolio
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+````
+
+
+---
+
+✨ Made with ❤️ by \[Rahil Bhoot]
